@@ -1,4 +1,4 @@
-
+Experience anime card collection like never before with vip Scripts for anime card collection, the #1 Script. Includes unlimited stamina and aimbot
 
 
 
